@@ -3,15 +3,14 @@ Hi 👋 My name is Victor Hugo
 
 ### | Long story short
 Passionate about learning new technologies and frameworks since I was 12 years old <br>
-I'm graduated in IT technician and I'm studying Computer Engineering
+I'm graduated in IT technician and I'm studying Computer Science
 
-» 🌍  I'm based in Brazil - São Paulo
-<br>
-» ✏️  I'm learning Bootstrap and Sass
+
+» ✏️  I am 3/8 graduated
 <br>
 » 🤝  I'm open to collaborating on Almost everything
 <br>
-» ⚡  Call me Pablo with you want
+» ⚡  They call me Pablo 
 
 
 
